@@ -1,6 +1,10 @@
 import random
 from collections import Counter
 
+name=input("what is your name: ")
+print(name)
+print(" lets start")
+
 someWords = '''apple banana mango strawberry 
 orange grape pineapple   lemon coconut watermelon 
 cherry papaya berry peach lychee muskmelon'''
@@ -59,4 +63,5 @@ if __name__ == '__main__':
 
     except KeyboardInterrupt:
         print('\nGame interrupted. Bye! Bye!!')
+
         exit()
